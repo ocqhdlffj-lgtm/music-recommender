@@ -54,7 +54,7 @@ input[type=search]{flex:1;min-width:180px;border:1px solid var(--line);backgroun
 .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:6px}
 .card.pick{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
 .top{display:flex;justify-content:space-between;gap:8px}
-.title{font-weight:800;font-size:17px;letter-spacing:-.01em}
+.title{color:var(--ink);font-weight:800;font-size:17px;letter-spacing:-.01em;text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
 .artist{color:var(--muted);font-size:14px}
 .fav{background:none;border:0;font-size:20px;cursor:pointer;color:var(--muted);line-height:1;padding:0 2px}
 .fav[aria-pressed="true"]{color:var(--star)}
@@ -277,20 +277,25 @@ function current(){
 
 function esc(t){ return String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
 
+function youtubeMusicUrl(s){
+  return "https://music.youtube.com/search?q="+encodeURIComponent(s.artist+" "+s.title);
+}
+
 function card(s){
   const fav = favs.has(favKey(s));
   const qq = encodeURIComponent(s.artist+" "+s.title);
-  const url = "https://www.youtube.com/results?search_query="+qq;
+  const musicUrl = youtubeMusicUrl(s);
+  const youtubeUrl = "https://www.youtube.com/results?search_query="+qq;
   const age = state.tab==="then" && state.similar===null && state.birth ? `<span class="tag age">${s.year-state.birth}살 때</span>` : "";
   const mine = edits[favKey(s)] ? `<span class="tag mine">✎ 고친 태그</span>` : "";
   const tags = age + mine + [s.genre, s.year+"년", ...s.moods, ...s.scenes].map(t=>`<span class="tag">${esc(t)}</span>`).join("");
   const body = state.editing===s.id ? editorHtml(s) : `<div class="tags">${tags}</div>`;
   return `<article class="card${state.pick===s.id?" pick":""}">
-    <div class="top"><div><div class="title">${esc(s.title)}</div><div class="artist">${esc(s.artist)}</div></div>
+    <div class="top"><div><a class="title" href="${musicUrl}">${esc(s.title)}</a><div class="artist">${esc(s.artist)}</div></div>
     <button class="fav" type="button" data-id="${s.id}" aria-pressed="${fav}" aria-label="즐겨찾기">${fav?"★":"☆"}</button></div>
     <p class="note${/^(차트|명반|앨범) ·/.test(s.note)?" src":""}">${esc(s.note)}</p>
     ${body}
-    <div class="actions"><a class="listen" href="${url}" target="_blank" rel="noopener">▶ 유튜브</a><a class="svc" href="https://www.melon.com/search/total/index.htm?q=${qq}" target="_blank" rel="noopener">멜론</a><a class="svc" href="https://open.spotify.com/search/${qq}" target="_blank" rel="noopener">스포티파이</a><a class="svc" href="https://music.apple.com/kr/search?term=${qq}" target="_blank" rel="noopener">애플뮤직</a><button class="linkbtn sim" type="button" data-id="${s.id}">비슷한 곡 →</button><button class="linkbtn edit" type="button" data-id="${s.id}">태그 고치기</button></div>
+    <div class="actions"><a class="listen" href="${musicUrl}">▶ YouTube Music</a><a class="svc" href="${youtubeUrl}" target="_blank" rel="noopener">유튜브</a><a class="svc" href="https://www.melon.com/search/total/index.htm?q=${qq}" target="_blank" rel="noopener">멜론</a><a class="svc" href="https://open.spotify.com/search/${qq}" target="_blank" rel="noopener">스포티파이</a><a class="svc" href="https://music.apple.com/kr/search?term=${qq}" target="_blank" rel="noopener">애플뮤직</a><button class="linkbtn sim" type="button" data-id="${s.id}">비슷한 곡 →</button><button class="linkbtn edit" type="button" data-id="${s.id}">태그 고치기</button></div>
   </article>`;
 }
 
@@ -392,10 +397,10 @@ function renderQuiz(){
   let feed = "";
   if(quiz.picked!==null){
     const ok = q.opts[quiz.picked].ok, s = q.song;
-    const url = "https://www.youtube.com/results?search_query="+encodeURIComponent(s.artist+" "+s.title);
+    const musicUrl = youtubeMusicUrl(s);
     feed = `<p class="qfeed" style="color:${ok?"var(--ok)":"var(--bad)"}">${ok?"정답!":"아쉬워요."} ${esc(s.title)} · ${esc(s.artist)} · ${s.year}년</p>
       <p class="qsub">${esc(s.note.replace("차트 · ",""))}</p>
-      <div class="qrow"><button class="btn" id="qNext" type="button">${quiz.i+1<quiz.qs.length?"다음 문제":"결과 보기"}</button><a class="listen" href="${url}" target="_blank" rel="noopener">▶ 듣기</a></div>`;
+      <div class="qrow"><button class="btn" id="qNext" type="button">${quiz.i+1<quiz.qs.length?"다음 문제":"결과 보기"}</button><a class="listen" href="${musicUrl}">▶ YouTube Music</a></div>`;
   }
   box.innerHTML = `<div class="chips">${pools}</div><div class="qcard">
     <div class="qmeta"><span>${quiz.i+1} / ${quiz.qs.length}번 문제</span><span>맞힌 문제 ${quiz.right} · 최고 기록 ${best}</span></div>
