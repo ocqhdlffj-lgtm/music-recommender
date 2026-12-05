@@ -202,3 +202,60 @@ Sway|Michael Bublé|2003|재즈|설렘,신남|드라이브|맘보 리듬에 실�
 Liquid Spirit|Gregory Porter|2013|재즈|신남,위로|출근길|손뼉과 묵직한 바리톤의 가스펠 재즈
 Strasbourg/St. Denis|Roy Hargrove|2008|재즈|신남|출근길,드라이브|그루브가 살아 있는 현대 하드밥
 Rhapsody in Blue|George Gershwin|1924|재즈|신남,설렘|드라이브|클라리넷 글리산도로 시작하는 재즈와 클래식의 만남
+
+# 크리스마스 시즌 선곡
+# 국내: https://music.bugs.co.kr/musicpd/albumview/61583 · https://www.melon.com/dj/honor/djhonorweekplaylist_list.htm
+# 해외: https://www.melon.com/musicstory/inform.htm?mstorySeq=17432 · https://music.bugs.co.kr/musicpd/albumview/1143
+미리 메리 크리스마스 (feat. 천둥)|아이유|2010|K-pop|설렘,신남|드라이브,출근길|크리스마스 · 국내 시즌송 · Real
+Snowman|Sia|2017|팝|잔잔,설렘|드라이브,잠들기 전|크리스마스 · 해외 캐럴 · Everyday Is Christmas
+Must Have Love|SG 워너비, 브라운아이드걸스|2006|R&B/소울|설렘,신남|드라이브,출근길|크리스마스 · 국내 시즌송 · SG워너비 & 브라운아이드걸스 싱글
+Santa Tell Me|Ariana Grande|2014|팝|신남,설렘|드라이브,출근길|크리스마스 · 해외 캐럴 · Santa Tell Me
+White|핑클|1999|K-pop|설렘,신남|드라이브,출근길|크리스마스 · 국내 시즌송 · S.P.E.C.I.A.L
+Underneath the Tree|Kelly Clarkson|2013|팝|신남,설렘|운동,드라이브|크리스마스 · 해외 캐럴 · Wrapped in Red
+White Love (스키장에서)|터보|1998|댄스/일렉트로닉|신남,설렘|운동,드라이브|크리스마스 · 국내 시즌송 · Perfect Love
+It's Beginning to Look a Lot Like Christmas|Michael Bublé|2011|팝|잔잔,설렘|드라이브,공부·작업|크리스마스 · 해외 캐럴 · Christmas
+하얀 고백 (Lately)|인피니트|2011|K-pop|설렘,신남|드라이브,출근길|크리스마스 · 국내 시즌송 · 하얀 고백
+Mistletoe|Justin Bieber|2011|팝|잔잔,설렘|드라이브,공부·작업|크리스마스 · 해외 캐럴 · Under the Mistletoe
+흰눈 사이로 하이힐 타고|오렌지캬라멜, 뉴이스트|2012|K-pop|신남,설렘|드라이브,출근길|크리스마스 · 국내 시즌송 · 흰눈 사이로 하이힐 타고
+Feliz Navidad|José Feliciano|1970|팝|신남,설렘|운동,드라이브|크리스마스 · 해외 캐럴 · Feliz Navidad
+매일 크리스마스 (Everyday Christmas)|다비치|2021|발라드|설렘,위로|드라이브,잠들기 전|크리스마스 · 국내 시즌송 · 매일 크리스마스
+White Christmas|Bing Crosby|1942|팝|잔잔,그리움|공부·작업,잠들기 전|크리스마스 · 해외 캐럴 · Holiday Inn
+첫 겨울이니까|성시경, 아이유|2019|발라드|설렘,잔잔|드라이브,잠들기 전|크리스마스 · 국내 시즌송 · 첫 겨울이니까
+The Christmas Song|Nat King Cole|1946|재즈|잔잔,위로|공부·작업,잠들기 전|크리스마스 · 해외 캐럴 · 냇 킹 콜의 크리스마스 스탠더드
+This Christmas|태연|2017|발라드|잔잔,그리움|비 오는 날,잠들기 전|크리스마스 · 국내 시즌송 · This Christmas – Winter Is Coming
+It's the Most Wonderful Time of the Year|Andy Williams|1963|팝|신남,설렘|드라이브,출근길|크리스마스 · 해외 캐럴 · The Andy Williams Christmas Album
+Merry & Happy|TWICE|2017|K-pop|설렘,신남|드라이브,출근길|크리스마스 · 국내 시즌송 · Merry & Happy
+Happy Xmas (War Is Over)|John Lennon & Yoko Ono|1971|팝|위로,잔잔|드라이브,잠들기 전|크리스마스 · 해외 캐럴 · Happy Xmas (War Is Over)
+Dear Santa|소녀시대-태티서|2015|K-pop|설렘,신남|드라이브,출근길|크리스마스 · 국내 시즌송 · Dear Santa – X-Mas Special
+Wonderful Christmastime|Paul McCartney|1979|팝|신남,설렘|드라이브,출근길|크리스마스 · 해외 캐럴 · Wonderful Christmastime
+This Christmas|JYP Nation|2010|K-pop|신남,설렘|운동,드라이브|크리스마스 · 국내 시즌송 · This Christmas
+Do They Know It's Christmas?|Band Aid|1984|팝|위로,신남|드라이브,출근길|크리스마스 · 해외 캐럴 · Do They Know It's Christmas?
+울면 안 돼|비투비|2014|K-pop|신남,그리움|드라이브,출근길|크리스마스 · 국내 시즌송 · The Winter’s Tale
+Blue Christmas|Elvis Presley|1957|록|잔잔,그리움|드라이브,잠들기 전|크리스마스 · 해외 캐럴 · Elvis' Christmas Album
+첫눈에... (Snowy Wish)|소녀시대|2010|K-pop|설렘,신남|드라이브,출근길|크리스마스 · 국내 시즌송 · 훗 (Hoot)
+Christmas (Baby Please Come Home)|Darlene Love|1963|팝|신남,그리움|드라이브,출근길|크리스마스 · 해외 캐럴 · A Christmas Gift for You
+The Carol (희진, 현진, 하슬)|이달의 소녀|2016|K-pop|설렘,신남|드라이브,출근길|크리스마스 · 국내 시즌송 · HaSeul
+Sleigh Ride|The Ronettes|1963|팝|신남,설렘|운동,드라이브|크리스마스 · 해외 캐럴 · A Christmas Gift for You
+크리스마스 선물|김동률|2011|발라드|설렘,위로|드라이브,잠들기 전|크리스마스 · 국내 시즌송 · kimdongrYULE
+Santa Baby|Eartha Kitt|1953|재즈|잔잔,설렘|공부·작업,드라이브|크리스마스 · 해외 캐럴 · Santa Baby
+크리스마스 노래|포미닛, 비스트, 지나, 비투비, 노지훈, 신지훈, 김기리, 에이핑크, 허각|2013|K-pop|신남,설렘|드라이브,출근길|크리스마스 · 국내 시즌송 · 크리스마스 노래
+Let It Snow! Let It Snow! Let It Snow!|Dean Martin|1959|팝|잔잔,설렘|드라이브,공부·작업|크리스마스 · 해외 캐럴 · A Winter Romance
+Christmassy!|더보이즈|2020|K-pop|신남,설렘|드라이브,출근길|크리스마스 · 국내 시즌송 · Christmassy!
+Have Yourself a Merry Little Christmas|Judy Garland|1944|팝|잔잔,위로|공부·작업,잠들기 전|크리스마스 · 해외 캐럴 · Meet Me in St. Louis
+Christmas EveL|Stray Kids|2021|K-pop|신남|운동,드라이브|크리스마스 · 국내 시즌송 · Christmas EveL
+Have Yourself a Merry Little Christmas|Michael Bublé|2011|팝|잔잔,위로|공부·작업,잠들기 전|크리스마스 · 해외 캐럴 · Christmas
+Christmas Tree|V (뷔)|2021|발라드|잔잔,설렘|공부·작업,잠들기 전|크리스마스 · 국내 시즌송 · 그 해 우리는 OST
+Rudolph the Red-Nosed Reindeer|Gene Autry|1949|컨트리|신남,설렘|드라이브,출근길|크리스마스 · 해외 캐럴 · 루돌프 캐럴의 고전 녹음
+혼자 메리 크리스마스 (Prod. By 키겐)|애즈원, 양다일|2015|R&B/소울|잔잔,그리움|드라이브,잠들기 전|크리스마스 · 국내 시즌송 · 혼자 메리 크리스마스
+Frosty the Snowman|Gene Autry|1950|컨트리|신남,설렘|드라이브,출근길|크리스마스 · 해외 캐럴 · 눈사람 캐럴의 고전 녹음
+오늘부터 크리스마스|김연우|2026|K-pop|신남,설렘|드라이브,출근길|크리스마스 · 국내 시즌송 · 오늘부터 크리스마스
+Driving Home for Christmas|Chris Rea|1986|팝|잔잔,위로|드라이브,공부·작업|크리스마스 · 해외 캐럴 · 연말 귀갓길에 어울리는 시즌송
+화이트 (White)|온앤오프|2026|K-pop|신남,설렘|드라이브,출근길|크리스마스 · 국내 시즌송 · 화이트 (White)
+Christmas Lights|Coldplay|2010|록|잔잔,그리움|드라이브,잠들기 전|크리스마스 · 해외 캐럴 · Christmas Lights
+Last Christmas|애즈원|2002|R&B/소울|잔잔,그리움|드라이브,잠들기 전|크리스마스 · 국내 시즌송 · Carolling
+One More Sleep|Leona Lewis|2013|팝|신남,설렘|드라이브,출근길|크리스마스 · 해외 캐럴 · Christmas, with Love
+크리스마스 소원 (Grown Up Christmas List)|애즈원|2006|R&B/소울|잔잔,위로|공부·작업,잠들기 전|크리스마스 · 국내 시즌송 · 크리스마스 소원
+Christmas (Baby Please Come Home)|Mariah Carey|1994|팝|신남,그리움|드라이브,출근길|크리스마스 · 해외 캐럴 · Merry Christmas
+My Only Wish (This Year)|Britney Spears|2000|팝|신남,설렘|운동,드라이브|크리스마스 · 해외 캐럴 · Platinum Christmas
+Happy Holiday / The Holiday Season|Andy Williams|1963|팝|신남,설렘|드라이브,출근길|크리스마스 · 해외 캐럴 · The Andy Williams Christmas Album
+It's Christmas Time Again|Backstreet Boys|2012|팝|신남,설렘|드라이브,출근길|크리스마스 · 해외 캐럴 · It's Christmas Time Again

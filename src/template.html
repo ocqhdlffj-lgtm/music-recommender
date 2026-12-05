@@ -253,8 +253,15 @@ function normQ(v){ return String(v||"").toLowerCase().replace(/[\s.,'’"“”!
 const christmasAlbum = /^(?:명반|앨범) · (?:A Charlie Brown Christmas|Christmas Songs(?: II)?|The Christmas Album|A Very Laufey Holiday|A Traditional Christmas|The Season \(2005\)|December \((?:1982|2002)\)|And Winter Came…)(?: \(|$)/i;
 const christmasTitle = /\b(?:christmas(?:time)?|xmas|jingle bells?|santa (?:claus|baby|tell me)|silent night|o holy night|feliz navidad|let it snow|winter wonderland|little drummer boy|deck the halls|auld lang syne|frosty the snowman|silver bells|carol of the bells|rudolph the red.nosed reindeer)\b|^sleigh ride$|크리스마스|징글벨|고요한 밤/i;
 
+const christmasChartSongs = new Set([
+  "첫 눈|EXO",
+  "12월의 기적|EXO",
+  "겨울 고백|성시경, 박효신, 서인국, 빅스",
+  "하얀 겨울|미스터 투",
+]);
+
 function isChristmasSong(s){
-  return christmasAlbum.test(s.note) ||
+  return s.note.startsWith("크리스마스 · ") || christmasChartSongs.has(favKey(s)) || christmasAlbum.test(s.note) ||
     (christmasTitle.test(s.title) && !/\(narration\)/i.test(s.title));
 }
 
