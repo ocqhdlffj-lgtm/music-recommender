@@ -119,6 +119,40 @@ input[type=search]{flex:1;min-width:180px;border:1px solid var(--line);backgroun
 .qbig{font-size:34px;font-weight:800;font-variant-numeric:tabular-nums;margin:0}
 .tag.age{background:var(--accent-soft);color:var(--accent);font-weight:700}
 footer{margin-top:40px;color:var(--muted);font-size:12px;text-align:center}
+
+.christmas-hero{
+  --christmas-photo:url("__CHRISTMAS_HERO__");
+  position:relative;display:flex;align-items:center;min-height:320px;margin-top:20px;
+  padding:clamp(24px,5vw,54px);overflow:hidden;border:1px solid #a88451;border-radius:22px;
+  color:#fff8e8;background-color:#102219;
+  background-image:linear-gradient(90deg,rgba(8,20,14,.77),rgba(11,22,16,.32) 52%,transparent 78%),var(--christmas-photo);
+  background-size:cover;background-position:center 20%;box-shadow:0 12px 30px rgba(23,43,32,.18);
+}
+.christmas-hero::after{content:"";position:absolute;inset:8px;border:1px solid rgba(244,214,156,.34);border-radius:15px;pointer-events:none}
+.christmas-hero-copy{position:relative;z-index:1;max-width:480px}
+.christmas-hero h2{
+  margin:0;color:#fff8e8;font-family:"Batang","AppleMyungjo",Georgia,serif;
+  font-size:clamp(2.2rem,5vw,4.05rem);font-weight:700;line-height:1.16;letter-spacing:-.055em;
+}
+.christmas-hero p{margin:14px 0 22px;color:#f5e6cc;font-size:15px}
+.christmas-hero a{
+  display:inline-block;border:1px solid #ffdf9f;border-radius:999px;background:#f2ce8c;
+  color:#2d2317;padding:10px 17px;font-weight:800;font-size:14px;text-decoration:none;
+}
+.christmas-hero a:hover{background:#ffe4af}
+.christmas-hero a:focus-visible{outline:2px solid #fff8e8;outline-offset:3px}
+:root[data-christmas] .card{border-top:3px solid #b58b55}
+:root[data-christmas] .card:nth-child(even){border-top-color:var(--accent)}
+:root[data-christmas] .card.pick{border-top-color:var(--accent)}
+@media (max-width:560px){
+  .christmas-hero{
+    min-height:326px;align-items:flex-end;padding:24px;
+    background-image:linear-gradient(0deg,rgba(8,20,14,.98),rgba(8,20,14,.72) 34%,transparent 76%),var(--christmas-photo);
+    background-position:right top;
+  }
+  .christmas-hero h2{font-size:clamp(2rem,9vw,3.1rem)}
+  .christmas-hero p{margin:9px 0 14px;font-size:14px}
+}
 </style>
 </head>
 <body>
@@ -129,14 +163,23 @@ footer{margin-top:40px;color:var(--muted);font-size:12px;text-align:center}
       <p class="sub">기분과 상황을 고르면 <span id="total"></span>곡 중에서 어울리는 노래를 골라 드려요.</p>
     </div>
     <div class="hbtns">
+      <button class="chip" id="christmasBtn" type="button" aria-pressed="false">🎄 크리스마스</button>
       <button class="theme" id="dlBtn" type="button">⬇ HTML 받기</button>
       <button class="theme" id="themeBtn" type="button">테마 전환</button>
       <span class="toast" id="dlMsg" role="status"></span>
     </div>
   </header>
 
+
+  <section class="christmas-hero" id="christmasHero" aria-labelledby="christmasTitle" hidden>
+    <div class="christmas-hero-copy">
+      <h2 id="christmasTitle">크리스마스에<br>듣는 음악</h2>
+      <p>캐럴과 겨울 시즌송 <span id="christmasTotal"></span>곡</p>
+      <a href="#count">캐럴 목록 보기 ↓</a>
+    </div>
+  </section>
+
   <section class="panel" id="filters" aria-label="필터">
-    <div class="group"><button class="chip" id="christmasBtn" type="button" aria-pressed="false">🎄 크리스마스</button></div>
     <div class="group"><div class="label">지금 기분</div><div class="chips" id="f-mood"></div></div>
     <div class="group"><div class="label">상황</div><div class="chips" id="f-scene"></div></div>
     <div class="group"><div class="label">장르</div><div class="chips" id="f-genre"></div></div>
@@ -164,7 +207,7 @@ footer{margin-top:40px;color:var(--muted);font-size:12px;text-align:center}
   <div class="simbar" id="simbar" hidden><span id="simText"></span><button class="btn ghost" id="simClose" type="button">← 목록으로 돌아가기</button></div>
   <div class="tools" id="tools" hidden></div>
   <textarea class="copybox" id="copyBox" readonly hidden aria-label="복사할 내용"></textarea>
-  <div class="count" id="count"></div>
+  <div class="count" id="count" tabindex="-1"></div>
   <div class="grid" id="grid"></div>
   <div class="more"><button class="btn ghost" id="moreBtn" type="button" hidden>더 보기</button></div>
 
@@ -345,6 +388,7 @@ function render(keepLimit){
   if(simOn){ const b=SONGS[state.similar]; document.getElementById("simText").innerHTML = `<b>${esc(b.title)}</b> · ${esc(b.artist)}와(과) 비슷한 곡 (같은 가수, 장르, 분위기, 시대 순)`; }
   if(state.tab==="then") renderThen();
   const qOn = state.tab==="quiz" && !simOn;
+  document.getElementById("christmasHero").hidden = !state.christmas || qOn;
   document.getElementById("quiz").hidden = !qOn;
   document.getElementById("filters").hidden = qOn;
   for(const id of ["count","grid","moreBtn"]) document.getElementById(id).classList.toggle("qhide", qOn);
@@ -586,6 +630,7 @@ document.getElementById("dlBtn").onclick = async () => {
 };
 
 document.getElementById("total").textContent = SONGS.length.toLocaleString("ko-KR");
+document.getElementById("christmasTotal").textContent = SONGS.filter(s=>s.christmas).length.toLocaleString("ko-KR");
 buildChips(); render();
 </script>
 </body>

@@ -4,7 +4,7 @@
 사용법:  python build.py          (HTML 생성)
          python build.py --check  (형식 검증만, 파일은 안 씀)
 """
-import json, sys, pathlib
+import base64, json, sys, pathlib
 
 ROOT = pathlib.Path(__file__).parent
 MOODS = ["신남","잔잔","위로","설렘","그리움"]
@@ -68,6 +68,10 @@ def render(songs, template=None):
     assert template.count(PLACEHOLDER) == 1, "template.html: 데이터 자리표시자가 정확히 1개여야 함"
     # </script> 조기 종료 방지
     data = json.dumps(songs, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    if "__CHRISTMAS_HERO__" in template:
+        image = (ROOT/"src/christmas-hero.webp").read_bytes()
+        image_url = "data:image/webp;base64," + base64.b64encode(image).decode("ascii")
+        template = template.replace("__CHRISTMAS_HERO__", image_url)
     return template.replace(PLACEHOLDER, data)
 
 def main(argv):
